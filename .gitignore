@@ -1,0 +1,65 @@
+# Великі файли
+*.mp4
+*.zip
+*.pdf
+*.docx
+
+# Папки з даними
+data/
+__pycache__/
+results/
+logs/
+
+# GAN generated images
+*.png
+*.jpg
+*.jpeg
+image_at_epoch_*.png
+training_metrics.png
+
+# Saved models
+*.h5
+*.pth
+*.pt
+*.ckpt
+mnist_gan_generator.h5
+mnist_gan_discriminator.h5
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Env
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorFlow
+*.pb
+saved_model/
+checkpoint/
+
+# PyTorch
+lightning_logs/
+wandb/
